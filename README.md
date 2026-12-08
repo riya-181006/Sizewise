@@ -1,8 +1,8 @@
-# Universal Size Profile
+# SizeWise
 
 **Measure once. Match every brand. Shop with confidence.**
 
-Universal Size Profile lets a shopper enter their body measurements a single time and get a suggested clothing size for each supported brand, along with the reason for the suggestion.
+SizeWise (Universal Size Profile) lets a shopper enter their body measurements a single time and get a suggested clothing size for each supported brand, along with the reason for the suggestion.
 
 > Mini project. Scope: **tops only**, **3 brands**, designed around Indian shoppers.
 
@@ -64,7 +64,7 @@ Example (illustrative data): a shopper with chest 98 cm and waist 84 cm gets **M
 
 ```bash
 git clone <repository-url>
-cd universal-size-profile
+cd sizewise
 ```
 
 ### 2. Start the server
@@ -190,7 +190,7 @@ Made-up charts are marked `"isSample": true`. For real charts, record the source
 ## Project structure
 
 ```
-universal-size-profile/
+sizewise/
 ├── README.md
 ├── .gitignore
 ├── client/
