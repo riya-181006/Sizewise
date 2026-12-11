@@ -1,0 +1,273 @@
+.rs-page {
+  --rs-ink: #1f2330;
+  --rs-muted: #5d6475;
+  --rs-line: #dcdfe6;
+  --rs-surface: #ffffff;
+  --rs-soft: #f4f5f8;
+  --rs-accent: #3b4cca;
+  --rs-ok: #1b6e3d;
+  --rs-ok-bg: #e3f4ea;
+  --rs-warn: #7a4f00;
+  --rs-warn-bg: #fff1d6;
+  --rs-bad: #a4262c;
+  --rs-bad-bg: #fde7e9;
+
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  color: var(--rs-ink);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.rs-page h1,
+.rs-page h2,
+.rs-page p {
+  margin: 0;
+}
+
+.rs-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.rs-header h1 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.rs-subtitle {
+  margin-top: 4px;
+  color: var(--rs-muted);
+}
+
+.rs-btn {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.rs-btn-primary {
+  background: var(--rs-accent);
+  color: #ffffff;
+}
+
+.rs-btn-secondary {
+  background: var(--rs-surface);
+  color: var(--rs-ink);
+  border-color: var(--rs-line);
+}
+
+.rs-btn:focus-visible,
+.rs-select:focus-visible {
+  outline: 3px solid var(--rs-accent);
+  outline-offset: 2px;
+}
+
+.rs-picker {
+  margin-bottom: 20px;
+}
+
+.rs-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.rs-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--rs-line);
+  border-radius: 10px;
+  background: var(--rs-surface);
+  color: var(--rs-ink);
+  font: inherit;
+}
+
+.rs-picker-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  color: var(--rs-muted);
+  font-size: 0.9rem;
+}
+
+.rs-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--rs-warn-bg);
+  color: var(--rs-warn);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.rs-status {
+  margin: 16px 0;
+  color: var(--rs-muted);
+}
+
+.rs-error {
+  margin: 16px 0;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--rs-bad-bg);
+  color: var(--rs-bad);
+}
+
+.rs-error .rs-btn {
+  margin-top: 12px;
+}
+
+.rs-empty {
+  padding: 40px 16px;
+  text-align: center;
+}
+
+.rs-empty p {
+  margin: 8px 0 20px;
+  color: var(--rs-muted);
+}
+
+.rs-card {
+  margin-bottom: 16px;
+  padding: 28px 20px;
+  border: 1px solid var(--rs-line);
+  border-radius: 16px;
+  background: var(--rs-soft);
+  text-align: center;
+}
+
+.rs-card-label {
+  color: var(--rs-muted);
+}
+
+.rs-size {
+  margin-top: 4px;
+  font-size: 4.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--rs-accent);
+}
+
+.rs-card-nofit {
+  background: var(--rs-bad-bg);
+  border-color: transparent;
+}
+
+.rs-card-title {
+  margin-bottom: 8px;
+  font-size: 1.25rem;
+  color: var(--rs-bad);
+}
+
+.rs-card-text {
+  color: var(--rs-ink);
+}
+
+.rs-alert {
+  margin-bottom: 24px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--rs-warn-bg);
+  color: var(--rs-warn);
+}
+
+.rs-alert p {
+  margin-top: 4px;
+}
+
+.rs-section-title {
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+}
+
+.rs-table-wrap {
+  overflow-x: auto;
+}
+
+.rs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.rs-table th,
+.rs-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rs-line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.rs-table thead th {
+  color: var(--rs-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.rs-table tbody th {
+  font-weight: 600;
+}
+
+.rs-pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.rs-pill-match {
+  background: var(--rs-ok-bg);
+  color: var(--rs-ok);
+}
+
+.rs-pill-borderline {
+  background: var(--rs-warn-bg);
+  color: var(--rs-warn);
+}
+
+.rs-pill-tight,
+.rs-pill-loose {
+  background: var(--rs-bad-bg);
+  color: var(--rs-bad);
+}
+
+@media (max-width: 520px) {
+  .rs-header {
+    flex-direction: column;
+  }
+
+  .rs-header .rs-btn {
+    width: 100%;
+  }
+
+  .rs-size {
+    font-size: 3.5rem;
+  }
+
+  .rs-table {
+    font-size: 0.85rem;
+  }
+
+  .rs-table th,
+  .rs-table td {
+    padding: 8px 4px;
+    white-space: normal;
+  }
+
+  .rs-pill {
+    padding: 2px 8px;
+    font-size: 0.8rem;
+  }
+}
